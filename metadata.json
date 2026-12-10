@@ -1,0 +1,8 @@
+{
+  "name": "Know Your Water",
+  "description": "Know Your Water — Water-Quality Monitoring and Heavy Metal Pollution Index (HPI) Platform",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
